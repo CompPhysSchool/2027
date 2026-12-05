@@ -27,5 +27,6 @@ On March 1–3, participants choose either the individual lectures or the [hacka
 - Biophysics and systems biology
 - First-principles calculations
 - Machine learning potentials
+- Fluid dynamics
 
 More lectures will be added as they are decided.
