@@ -71,6 +71,8 @@ Hackathon participants who meet the conditions for using the supercomputers can 
 
 ## CompPhysHack2026
 
+![CompPhysHack2026 key visual](/images/compphyshack2026_keyvisual.jpg)
+
 [CompPhysHack2026](https://qc-hybrid.github.io/CompPhysHack2026/) was held in Naha on March 6–8, 2026. About 30 participants (students, postdocs, and faculty) worked in five teams, with backgrounds ranging from computational physics to theoretical physics, theoretical chemistry, and applied mathematics. There was a hands-on tutorial on the first day ([materials](https://atelierarith.github.io/CompPhysHack2026HandsOn/)) and a lecture by Jin-Guo Liu, ["Vibe Coding Done Right"](https://qc-hybrid.github.io/CompPhysHack2026/slides/vibecoding-JinGuoLiu.pdf), on the second day. The rest of the time, participants worked on problems they had brought, together with AI agents such as Claude Code, Codex, and Cursor. Over the three days, the five teams presented more than 20 results. Here are some of them:
 
 - **Physics without writing code**: A team built a dynamical mean-field theory (DMFT) program, a standard method for strongly correlated electrons, by discussing it with the AI, and reproduced the metal–insulator transition. Not a single line of code was written by hand.

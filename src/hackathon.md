@@ -71,6 +71,8 @@ Hackathon の参加者で、スパコンの使用条件を満たしていれば�
 
 ## CompPhysHack2026 の様子
 
+![CompPhysHack2026 のキービジュアル](/images/compphyshack2026_keyvisual.jpg)
+
 [CompPhysHack2026](https://qc-hybrid.github.io/CompPhysHack2026/) は2026年3月6日〜8日に那覇で開き、学生・ポスドク・教員の約30名が5チームに分かれて参加しました。専門は計算物理のほか、理論物理、理論化学、応用数学とさまざまです。初日にハンズオン（[資料](https://atelierarith.github.io/CompPhysHack2026HandsOn/)）、2日目に Jin-Guo Liu さんの講義 ["Vibe Coding Done Right"](https://qc-hybrid.github.io/CompPhysHack2026/slides/vibecoding-JinGuoLiu.pdf) があり、それ以外の時間は、参加者が持ち寄った題材に AI エージェント（Claude Code、Codex、Cursor など）と一緒に取り組みました。3日間で、5チームから合わせて20以上の成果が発表されました。その一部です。
 
 - **コードを1行も書かずに物理の計算**: 強相関電子系の代表的な手法である動的平均場理論（DMFT）のプログラムを AI と相談しながら作り、金属-絶縁体転移を再現しました。人が書いたコードは0行です。
