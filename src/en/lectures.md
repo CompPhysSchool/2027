@@ -29,10 +29,10 @@ On March 1–3, participants choose either the individual lectures or the [hacka
 - Sho Sonoda (RIKEN AIP): machine learning, and formalizing mathematics with AI and Lean
 - Terumasa Tadano (NIMS): first-principles calculations
 - Yasunobu Ando (Institute of Science Tokyo): machine learning potentials
+- Aiko Yakeno (Institute of Fluid Science, Tohoku University): fluid dynamics (laminar–turbulent transition)
 
 ### Planned fields (lecturers to be announced)
 
 - Biophysics and systems biology
-- Fluid dynamics
 
 More lectures will be added as they are decided.
