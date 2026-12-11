@@ -27,12 +27,12 @@ On March 1–3, participants choose either the individual lectures or the [hacka
 - Satoshi Morita (Keio University): tensor networks (tensor renormalization group)
 - Tetsuya Onogi (The University of Osaka): lattice field theory
 - Sho Sonoda (RIKEN AIP): machine learning, and formalizing mathematics with AI and Lean
+- Terumasa Tadano (NIMS): first-principles calculations
+- Yasunobu Ando (Institute of Science Tokyo): machine learning potentials
 
 ### Planned fields (lecturers to be announced)
 
 - Biophysics and systems biology
-- First-principles calculations
-- Machine learning potentials
 - Fluid dynamics
 
 More lectures will be added as they are decided.
