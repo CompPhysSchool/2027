@@ -43,8 +43,8 @@ March 1 starts with an introduction in lecture format. Later that day, participa
 
 | Time | Session |
 | --- | --- |
-| 9:00–9:30 | Short talk (Hiroshi Shinaoka, title TBA) |
-| 9:30–12:15 | Team work |
+| 9:00–10:00 | Short talk (Hiroshi Shinaoka, title TBA) |
+| 10:00–12:15 | Team work |
 | 13:20–16:00 | Team work |
 | 16:00–16:20 | Progress check-in |
 
