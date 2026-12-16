@@ -13,6 +13,7 @@ Common to all participants (optional for hackathon participants): topic introduc
 ### Speakers
 
 - Kentaro Kitagawa (ISSP, The University of Tokyo): using AI in condensed-matter experiments
+- Ryo Tamura (NIMS): autonomous experiments linking Bayesian optimization and robotic experiments
 
 Other speakers will be announced.
 
