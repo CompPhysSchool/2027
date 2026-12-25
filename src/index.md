@@ -63,6 +63,8 @@ features:
 - [科学研究費助成事業（科研費）学術変革領域研究（A）<br class="mobile-only">相関設計で挑む量子創発](https://cds.phys.s.u-tokyo.ac.jp/)
 - [科学研究費助成事業（科研費）学術変革領域研究（B）<br class="mobile-only">細胞と人工細胞を包括する『生命-非生命転移』の統一的学理](https://life-nonlife.com/)
 - [JST 共創の場形成支援プログラム（COI-NEXT）<br class="mobile-only">量子ソフトウェアとHPC・シミュレーション技術の共創によるサスティナブルAI研究拠点](https://sqai.jp/)
+- 次世代計算科学グランドリーチプログラム 区分B採択課題<br class="mobile-only">「量子もつれを解き明かす強相関第一原理計算ワークフローの構築」
+- 次世代計算科学グランドリーチプログラム 区分D採択課題<br class="mobile-only">「次世代HPC・計測と連動する物質科学の共創基盤構築」
 
 ## 後援
 
