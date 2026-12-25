@@ -62,7 +62,7 @@ The school is supported by the following programs.
 - [Grant-in-Aid for Transformative Research Areas (A)<br class="mobile-only"> Exploring quantum emergence through correlation design science](https://cds.phys.s.u-tokyo.ac.jp/)
 - [Grant-in-Aid for Transformative Research Areas (B)<br class="mobile-only"> A unified science of "life/non-life transition" encompassing cells and artificial cells](https://life-nonlife.com/)
 - [Program on Open Innovation Platforms for Industry-Academia Co-Creation (COI-NEXT)<br class="mobile-only"> Center of Innovation for Sustainable Quantum AI (SQAI)](https://sqai.jp/)
-- MEXT Next-Generation Computational Science Global Reach & Innovation Program, Category B<br class="mobile-only"> Building first-principles calculation workflows for strongly correlated systems to unravel quantum entanglement
+- MEXT Next-Generation Computational Science Global Reach & Innovation Program, Category B<br class="mobile-only"> Ab Initio Workflow for Quantum-Entangled Electrons
 - MEXT Next-Generation Computational Science Global Reach & Innovation Program, Category D<br class="mobile-only"> Construction of a Collaborative Infrastructure for Materials Science Integrated with Next-Generation HPC and Measurement Technologies
 
 ## Endorsement
